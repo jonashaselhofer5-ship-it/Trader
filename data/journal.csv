@@ -561,3 +561,4 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-12T11:17:05,safe,ENTRY,TGT,9394.7,rsi2_dip,3.47,93946.98,False
 2026-12-12T11:17:05,safe,ENTRY,PFE,9394.7,rsi2_dip,4.45,93946.98,False
 2026-12-12T11:17:05,safe,SNAPSHOT,,93946.98,,,93946.98,False
+2026-12-15T15:31:09,safe,SNAPSHOT,,91972.23,,,91972.23,False
