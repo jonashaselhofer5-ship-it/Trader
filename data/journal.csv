@@ -563,3 +563,4 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-12T11:17:05,safe,SNAPSHOT,,93946.98,,,93946.98,False
 2026-12-15T15:31:09,safe,SNAPSHOT,,91972.23,,,91972.23,False
 2026-12-16T09:32:39,safe,SNAPSHOT,,90804.84,,,90804.84,False
+2026-12-17T01:50:54,safe,SNAPSHOT,,90418.95,,,90418.95,False
