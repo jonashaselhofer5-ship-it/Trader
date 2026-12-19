@@ -577,3 +577,12 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-18T00:50:41,safe,ENTRY,RTX,9184.55,rsi2_dip,3.86,91845.45,False
 2026-12-18T00:50:41,safe,ENTRY,JNJ,9184.55,rsi2_dip,6.99,91845.45,False
 2026-12-18T00:50:41,safe,SNAPSHOT,,91845.45,,,91845.45,False
+2026-12-19T00:45:23,safe,EXIT,CL,76.78,sma5_exit (+0.8%),,92961.48,False
+2026-12-19T00:45:23,safe,EXIT,COST,-19.02,sma5_exit (-0.2%),,92961.48,False
+2026-12-19T00:45:23,safe,EXIT,GILD,-407.92,sma5_exit (-4.3%),,92961.48,False
+2026-12-19T00:45:23,safe,EXIT,KO,47.48,sma5_exit (+0.5%),,92961.48,False
+2026-12-19T00:45:23,safe,EXIT,LOW,-541.81,max_hold_days (-5.7%),,92961.48,False
+2026-12-19T00:45:23,safe,EXIT,RTX,166.39,sma5_exit (+1.8%),,92961.48,False
+2026-12-19T00:45:23,safe,ENTRY,SHY,9296.15,rsi2_dip,3.62,92961.48,False
+2026-12-19T00:45:23,safe,ADD_PARK,SHY,46480.74,,,92961.48,False
+2026-12-19T00:45:23,safe,SNAPSHOT,,92961.48,,,92961.48,False
