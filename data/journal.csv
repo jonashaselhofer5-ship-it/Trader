@@ -586,3 +586,8 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-19T00:45:23,safe,ENTRY,SHY,9296.15,rsi2_dip,3.62,92961.48,False
 2026-12-19T00:45:23,safe,ADD_PARK,SHY,46480.74,,,92961.48,False
 2026-12-19T00:45:23,safe,SNAPSHOT,,92961.48,,,92961.48,False
+2026-12-22T02:46:35,safe,EXIT,CMG,322.45,sma5_exit (+3.5%),,92897.19,False
+2026-12-22T02:46:35,safe,EXIT,JNJ,81.57,sma5_exit (+0.9%),,92897.19,False
+2026-12-22T02:46:35,safe,EXIT,PFE,-522.56,sma5_exit (-5.6%),,92897.19,False
+2026-12-22T02:46:35,safe,ADD_PARK,SHY,27830.53,,,92897.19,False
+2026-12-22T02:46:35,safe,SNAPSHOT,,92897.19,,,92897.19,False
