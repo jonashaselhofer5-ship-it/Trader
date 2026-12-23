@@ -591,3 +591,5 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-22T02:46:35,safe,EXIT,PFE,-522.56,sma5_exit (-5.6%),,92897.19,False
 2026-12-22T02:46:35,safe,ADD_PARK,SHY,27830.53,,,92897.19,False
 2026-12-22T02:46:35,safe,SNAPSHOT,,92897.19,,,92897.19,False
+2026-12-23T01:31:00,safe,ADD_PARK,SHY,221.32,,,93150.66,False
+2026-12-23T01:31:00,safe,SNAPSHOT,,93150.66,,,93150.66,False
