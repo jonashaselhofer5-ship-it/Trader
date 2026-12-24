@@ -593,3 +593,6 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-22T02:46:35,safe,SNAPSHOT,,92897.19,,,92897.19,False
 2026-12-23T01:31:00,safe,ADD_PARK,SHY,221.32,,,93150.66,False
 2026-12-23T01:31:00,safe,SNAPSHOT,,93150.66,,,93150.66,False
+2026-12-24T01:37:34,safe,EXIT,LLY,172.61,sma5_exit (+1.9%),,93318.04,False
+2026-12-24T01:37:34,safe,ADD_PARK,SHY,9405.74,,,93318.04,False
+2026-12-24T01:37:34,safe,SNAPSHOT,,93318.04,,,93318.04,False
