@@ -601,3 +601,5 @@ timestamp,strategy,action,symbol,amount,reason,rsi2,equity,in_market
 2026-12-26T01:26:35,safe,CLOSE_PARK,SHY,,,,93334.96,True
 2026-12-26T01:26:35,safe,ADD_PARK,SPY,93334.96,,,93334.96,True
 2026-12-26T01:26:35,safe,SNAPSHOT,,93334.96,,,93334.96,True
+2026-12-29T03:49:22,safe,ADD_PARK,SPY,11.51,,,93661.75,True
+2026-12-29T03:49:22,safe,SNAPSHOT,,93661.75,,,93661.75,True
